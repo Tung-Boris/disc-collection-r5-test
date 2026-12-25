@@ -79,6 +79,38 @@ dialog{width:min(92vw,760px);box-sizing:border-box;border-radius:12px}
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 /* Keep the OneDrive test controls available but collapsed by default. */
 #cloudPanelDisclosure>summary{cursor:pointer;font-size:1.25rem;font-weight:700;line-height:1.5;padding:8px 4px;color:#173c6d}
 #cloudPanelDisclosure>summary:focus-visible{outline:3px solid orange;outline-offset:3px}
@@ -116,8 +148,72 @@ dialog{width:min(92vw,760px);box-sizing:border-box;border-radius:12px}
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 #pagination{flex-wrap:wrap}#pageSizeLabel{display:flex;align-items:center;gap:6px;margin:0;white-space:nowrap}#pageSizeSelect{width:auto;min-width:84px;padding:8px}#pagination button{min-height:40px}#pagination button[hidden]{display:none!important}
 @media(max-width:600px){#pagination{gap:6px!important}#pageSizeLabel{font-size:14px}#pagination button{padding:10px 8px}}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -194,12 +290,76 @@ dialog{width:min(92vw,760px);box-sizing:border-box;border-radius:12px}
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 /* iPad: keep basic-data fields in four aligned columns like Windows. */
 @media (min-width:701px) and (max-width:999px){
  #fields > fieldset:first-child > .grid {grid-template-columns:repeat(4,minmax(0,1fr));align-items:end;}
  #fields > fieldset:first-child > .grid > label {align-self:end;}
  #fields > fieldset:first-child > .grid > * {min-width:0;}
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -240,6 +400,22 @@ dialog{width:min(92vw,760px);box-sizing:border-box;border-radius:12px}
  label:has(#f_id) .id-label-note{margin-left:-0.5em;}
  label:has(#f_id) > input{width:100%;}
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -303,7 +479,29 @@ function build(){for(const [name,fs] of groups){const box=document.createElement
 const hkTrackLists={"MACD065": ["古古惑惑 (Intro music)", "興波作浪", "我話事", "亂世巨星", "一起飛", "戰無不勝", "取消資格 (視聽版)", "不歡而散 (視聽版)", "沒那種命", "犯賤 (視聽版)", "全城效應", "你的我", "相依為命 (視聽版)", "撲火", "同一秒", "疑幻人生 (視聽版)", "獨行／黑白變奏 (視聽版)", "發現", "天煞孤星", "甘心替代你", "獻世 (視聽版)", "熱血燃燒", "友情歲月", "消失的光陰", "感激我遇見", "神啊！救救我吧", "聽海", "我愛的人 (視聽版)", "與我常在", "海闊天空", "極速", "刀光劍影", "友情歲月", "歲月友情演唱會製作特輯", "消失的光陰 MV"], "MACD081": ["Overture／勇", "狼來了", "數你", "小城大事", "原來過得很快樂＋再見二丁目", "因為所以", "烈女", "當女飛俠愛上萬能俠", "處處吻", "色惑", "斗零踭", "Overture", "出埃及記", "花與愛麗斯", "翅膀下的風", "少女的祈禱", "楊千嬅 Overture", "E-714342", "冰點", "笑中有淚", "可惜我是水瓶座", "野孩子", "最好的債", "大傻", "私奔", "開大", "熱血青年＋大激想", "抬起我的頭來", "飲酒思源", "好不容易遇見愛", "假如讓我說下去", "最後的歌", "習慣失戀", "終身美麗", "你最珍貴", "小飛俠", "大激想", "煉金術", "飛女正傳", "楊千嬅", "Making of Let’s Begin"], "MACD086": ["歌成就今天這個我", "Kong", "情歌", "好人", "Three Two One", "Erica", "WeTouch", "兩個女人", "一粒糖", "Make You Feel My Love", "我不好愛", "I Miss Love", "B.O.K", "想你的夜", "Volar", "決戰二世祖", "未輸", "三十日", "很想很想說再見", "男人KTV", "我有今日", "情永落", "命硬", "紅地氈"], "MACD110": ["OVERTURE", "年輕的聲音", "夜是跳舞版", "紅唇的吻", "不夜天", "飛躍千個夢", "歲月燃燒", "夜語", "華麗舞台", "夜性感", "萬眾期待", "空虛的感覺", "深淵感覺", "不可思議", "現在進行式", "係好歌", "好壞", "一秒轉機", "未必", "絕對＋點解", "流淚的背影", "怎麼天生不是女人", "我們都是這樣失戀的", "心中的歌", "憑什麼", "仍然能自己", "LIVE GOES ON", "ABC", "LIVE GOES ON talk", "AEIOU", "熱力節拍 WOU BOM BA", "又愛又恨", "流淚的怪獸", "我們", "再見 RAINY DAY＋心窩已瘋", "嗲噢", "三分鐘放縱＋我要跳舞", "忘情森巴舞", "愛不怕", "失樂園", "永遠愛著你", "失戀"], "MACD154": ["Blu-ray 1", "Overture", "地球來的人", "開始倒數", "因愛之罪名", "尋找白金漢", "遠在眼前", "Freakin’ Nightmare", "Preciously Mine", "Versace On The Floor", "報復式浪漫", "今天開始", "A New Day", "Keep On, Fight On", "Full Moon Party", "入場人士注意", "Dynamite", "DWBF", "世一", "Blu-ray 2", "思念即地獄", "一步一悔過", "Take A Breath", "Days, They’ve Gone Too Soon", "給缺席的人唱首歌", "我好想你", "Me and the Moon", "天涯無歌／紙筆墨／年月匆匆", "山旮旯", "愛斯基摩人之吻", "How Many Times"], "MACD164": ["Blu-ray 1", "朝聖", "發熱發亮", "我們的主題曲", "禁果花", "同年同月同日生", "心魔", "BANG BANG", "小心女人", "一夜成名", "哭泣遊戲", "上一次流淚", "如何掉眼淚", "愛是…", "愛是… 2.0", "罪與罰", "加爾各答的天使－德蘭修女", "Creo en Mi", "致我們的夢想", "信者得愛", "Blu-ray 2", "不拖不欠", "最後一次", "為何又是這樣錯", "感情線上", "終身美麗", "玻璃鞋", "回來我身邊", "如果你有事", "長恨歌", "Do Re Mi", "我這樣活了一天", "萬物有時", "世紀末煙花", "交換溫柔", "熱愛島", "如果我們不再見", "千年如一日", "我們都是這樣長大的", "捨不得你"], "MACD156": ["入場人士注意", "尋找隱世巨聲 (feat. Young Hysan)", "收到收到", "給你幸福 所以幸福", "在最好的時間做最好的你", "You Are My Everything"], "MACD151": ["願望之翼", "到了那裏就對吧", "密切接觸者", "氣流 (feat. AF)", "Nothing"]};
 function hkSourceSearch(){const host=$('hkResults');host.replaceChildren();const catalog=$('searchCatalog').value.trim().toUpperCase().replace(/[\s-]/g,''),barcode=normalizeBarcodeField(),title=$('searchTitle').value.trim().toLocaleLowerCase(),artist=$('searchArtist').value.trim().toLocaleLowerCase();if(!catalog&&!barcode&&!title&&!artist){host.append(el('p','請輸入發行編號、條碼、作品名稱或藝人名稱'));return false}const localReleases=items.filter(x=>x.catalog&&(x.releaseCountry==='香港'||x.releaseCountry==='HK')).map(x=>({...x,sourceName:'已有收藏',sourceUrl:x.sourceUrl||'',_local:true}));const matches=[...hkVerifiedReleases,...localReleases].filter(r=>(catalog&&r.catalog.replace(/-/g,'')===catalog)||(barcode&&r.barcode===barcode)||(title&&r.title.toLocaleLowerCase().includes(title))||(artist&&r.artist.toLocaleLowerCase().includes(artist)));const status=el('p',matches.length?'香港已核實資料：找到 '+matches.length+' 個版本（資料來源：唱片商商品記錄）':'香港版本索引及現有收藏未找到相符記錄。可使用下方商店搜尋連結人工核對。');host.append(status);for(const r of matches){const box=document.createElement('article');box.append(el('h3',r.title),el('p',[r.catalog,r.barcode,r.format,r.releaseCountry,r.release].join(' · ')));if(r.sourceUrl)link(box,'核對來源：'+r.sourceName,r.sourceUrl);if(r.extraSource)link(box,'CD Warehouse 商品資料',r.extraSource);const btn=el('button','選擇版本並自動填寫');btn.type='button';btn.onclick=()=>{for(const k of ['title','artist','category','format','releaseCountry','publisher','release','catalog','barcode','quantity','region','extras','sourceUrl','tracks']){const input=$('f_'+k),value=k==='tracks'?(hkTrackLists[r.catalog]||[]).map((t,i)=>/^Blu-ray [12]$/.test(t)?'\n'+t:(i+1)+'. '+t).join('\n').trim():(r[k]||'');if(!input||!value)continue;if(input.tagName==='SELECT'&&![...input.options].some(o=>o.value===value))continue;if(!input.value||k==='quantity'&&input.value==='1')input.value=value} $('f_format').dispatchEvent(new Event('change'));status.textContent='已填入香港版本資料，請核對後按「儲存收藏」。';};box.append(btn);host.append(box)}const terms=[catalog,barcode,title,artist].filter(Boolean).join(' ');link(host,'香港 CD Warehouse 網站搜尋','https://www.google.com/search?'+new URLSearchParams({q:'site:cdwarehouse.com.hk '+terms}));link(host,'香港唱片商資料搜尋','https://www.google.com/search?'+new URLSearchParams({q:'"'+terms+'" 香港 Blu-ray 唱片'}));return matches.length>0}
 $('hkSearch').onclick=hkSourceSearch;
-function link(host,name,url){const a=el('a',name+' ↗');a.href=url;a.target='_blank';a.rel='noopener noreferrer';a.className='btn';host.append(a)}async function useCover(url){try{const r=await fetch(url);if(!r.ok)throw Error();front=await compress(await r.blob());$('preview').src=front;$('preview').hidden=false;$('coverStatus').textContent='已選用封面，請儲存收藏'}catch(e){$('coverStatus').textContent='無法直接匯入圖片，請另存圖片後手動上傳'}}$('findCover').onclick=async()=>{const title=$('coverTitle').value.trim()||$('f_title').value.trim(),artist=$('coverArtist').value.trim(),edition=$('coverEdition').value,region=$('coverRegion').value;if(!title){$('coverStatus').textContent='請輸入專輯名稱';return}const host=$('covers');host.replaceChildren();$('coverStatus').textContent='搜尋中…';try{const specific=!!(edition||region),terms=[(specific?'release':'releasegroup')+':"'+title.replaceAll('"',' ')+'"'];if(artist)terms.push('artist:"'+artist.replaceAll('"',' ')+'"');if(region)terms.push('country:'+region);const kind=specific?'release':'release-group',d=await get('https://musicbrainz.org/ws/2/'+kind+'/?'+new URLSearchParams({query:terms.join(' AND '),fmt:'json',limit:'30'}),true);let rows=specific?(d.releases||[]):(d['release-groups']||[]);const desc=r=>[r.title,r.disambiguation,r.packaging].join(' '),limited=/limited|限定|限量|deluxe|collector/i,first=/first press|初回|初版/i,special=/special|特別|anniversary/i;if(edition)rows=rows.filter(r=>edition==='limited'?limited.test(desc(r)):edition==='first'?first.test(desc(r)):edition==='special'?special.test(desc(r)):!limited.test(desc(r))&&!first.test(desc(r))&&!special.test(desc(r)));$('coverStatus').textContent='找到 '+rows.length+' 個候選結果';for(const r of rows){const box=document.createElement('article');box.append(el('h3',r.title),el('p',(r['artist-credit']||[]).map(x=>x.name||x.artist?.name||'').join('')));const base='https://coverartarchive.org/'+kind+'/'+r.id+'/front-',im=document.createElement('img');im.src=base+'250';im.onerror=()=>{im.hidden=true};box.append(im);const b=el('button','選用此封面');b.onclick=()=>useCover(base+'500');box.append(b);link(box,'查看來源','https://musicbrainz.org/'+kind+'/'+r.id);host.append(box)}}catch(e){$('coverStatus').textContent='搜尋失敗或沒有資料'}};$('findRelease').onclick=async()=>{const title=$('searchTitle').value.trim(),artist=$('searchArtist').value.trim(),barcode=normalizeBarcodeField(),catalog=$('searchCatalog').value.trim(),country=$('searchCountry').value.trim(),format=$('searchFormat').value;if(!title&&!artist&&!barcode&&!catalog){$('searchStatus').textContent='請輸入搜尋條件';return}const host=$('results');host.replaceChildren();$('discogsResults').replaceChildren();$('searchStatus').textContent='搜尋中…';try{const queries=[];if(barcode){if(!/^\d{8,14}$/.test(barcode)){$('searchStatus').textContent='條碼格式不正確，請輸入 8 至 14 位數字';return}const codes=new Set([barcode]);if(barcode.length===12)codes.add('0'+barcode);if(barcode.length===13&&barcode.startsWith('0'))codes.add(barcode.slice(1));for(const code of codes)queries.push('barcode:'+code)}const terms=[];if(title)terms.push('release:"'+title.replaceAll('"',' ')+'"');if(artist)terms.push('artist:"'+artist.replaceAll('"',' ')+'"');if(catalog)terms.push('catno:"'+catalog.replaceAll('"',' ')+'"');if(country)terms.push('country:'+country);if(terms.length){queries.push(terms.join(' AND '));if(title&&artist)queries.push('release:"'+title.replaceAll('"',' ')+'" AND artist:"'+artist.replaceAll('"',' ')+'"');if(catalog)queries.push('catno:"'+catalog.replaceAll('"',' ')+'"')}const found=new Map();let failed=0;for(const query of [...new Set(queries)]){try{const d=await get('https://musicbrainz.org/ws/2/release/?'+new URLSearchParams({query,fmt:'json',limit:'100'}),true);for(const r of d.releases||[])found.set(r.id,r);if(found.size&&barcode)break;if(found.size&&!barcode)break}catch(e){failed++;if(failed===queries.length)throw e}}let rows=[...found.values()];if(format){const matching=rows.filter(r=>!(r.media||[]).length||(r.media||[]).some(m=>String(m.format||'').toLowerCase().includes(format==='4K UHD Blu-ray'?'uhd':format.toLowerCase())));if(matching.length)rows=matching}if(country&&barcode){const matching=rows.filter(r=>r.country===country);if(matching.length)rows=matching}if(!rows.length){hkSourceSearch();discogsFallback();$('searchStatus').textContent=failed?'部分搜尋失敗，未找到版本；可嘗試名稱或發行編號':'找不到符合條件的版本，請嘗試名稱或發行編號';return}$('searchStatus').textContent='找到 '+rows.length+' 個候選版本（請核對條碼及發行地區）';for(const r of rows){const box=document.createElement('article');box.append(el('h3',r.title),el('p',[r.date,r.country,r.barcode].filter(Boolean).join(' · ')));const apply=el('button','套用版本資料');apply.onclick=()=>{const labels=r['label-info']||[],v={title:r.title,original:r.title,artist:(r['artist-credit']||[]).map(x=>x.name||x.artist?.name||'').join(''),barcode:r.barcode||'',catalog:labels.map(x=>x['catalog-number']).filter(Boolean).join('、'),publisher:labels.map(x=>x.label?.name).filter(Boolean).join('、'),release:/^\d{4}-\d{2}-\d{2}$/.test(r.date||'')?r.date:'',releaseCountry:r.country||'',sourceUrl:'https://musicbrainz.org/release/'+r.id};for(const [k,value] of Object.entries(v))if(value&&!$('f_'+k).value)$('f_'+k).value=value;$('searchStatus').textContent='已填入空白欄位，請核對版本'};box.append(apply);const tracks=el('button','匯入 CD 曲目');tracks.onclick=async()=>{try{const d=await get('https://musicbrainz.org/ws/2/release/'+r.id+'?inc=recordings&fmt=json',true),lines=[];for(const [i,m] of (d.media||[]).entries()){if(!(m.tracks||[]).length)continue;lines.push('Disc '+(m.position||i+1));for(const [j,tr] of m.tracks.entries())lines.push((tr.number||j+1)+'. '+(tr.title||tr.recording?.title||'未命名'));lines.push('')}if(!lines.length)throw Error();if($('f_tracks').value&&!confirm('取代原有曲目？'))return;$('f_tracks').value=lines.join('\n').trim();$('searchStatus').textContent='曲目已匯入'}catch(e){$('searchStatus').textContent='曲目讀取失敗'}};box.append(tracks);link(box,'來源','https://musicbrainz.org/release/'+r.id);host.append(box)}}catch(e){$('searchStatus').textContent='查詢失敗，已提供香港及 Discogs 備用搜尋';hkSourceSearch();discogsFallback()}};const TOKEN_DB_NAME='影音光碟收藏資料庫',TOKEN_STORE='settings',TOKEN_RECORD='discogsToken';
+function link(host,name,url){const a=el('a',name+' ↗');a.href=url;a.target='_blank';a.rel='noopener noreferrer';a.className='btn';host.append(a)}async function useCover(url){
+ const job=++coverJob;
+ coverProcessing=true;
+ const saveButton=$('saveItem');
+ if(saveButton)saveButton.disabled=true;
+ $('coverStatus').textContent='正在處理封面…';
+ try{
+  const r=await fetch(url);
+  if(!r.ok)throw Error('下載封面失敗：HTTP '+r.status);
+  const result=await compress(await r.blob());
+  if(job!==coverJob)return;
+  if(!result||typeof result.data!=='string'||!result.data.startsWith('data:image/'))throw Error('圖片轉換結果無效');
+  front=result.data;
+  $('preview').src=front;
+  $('preview').hidden=false;
+  const status=$('coverUploadStatus');if(status)status.textContent=result.message||'封面已處理';
+  $('coverStatus').textContent='已選用封面，請儲存收藏';
+ }catch(e){
+  if(job===coverJob)$('coverStatus').textContent='無法直接匯入圖片：'+(e.message||'請另存圖片後手動上傳');
+ }finally{
+  if(job===coverJob){coverProcessing=false;if(saveButton)saveButton.disabled=false}
+ }
+}$('findCover').onclick=async()=>{const title=$('coverTitle').value.trim()||$('f_title').value.trim(),artist=$('coverArtist').value.trim(),edition=$('coverEdition').value,region=$('coverRegion').value;if(!title){$('coverStatus').textContent='請輸入專輯名稱';return}const host=$('covers');host.replaceChildren();$('coverStatus').textContent='搜尋中…';try{const specific=!!(edition||region),terms=[(specific?'release':'releasegroup')+':"'+title.replaceAll('"',' ')+'"'];if(artist)terms.push('artist:"'+artist.replaceAll('"',' ')+'"');if(region)terms.push('country:'+region);const kind=specific?'release':'release-group',d=await get('https://musicbrainz.org/ws/2/'+kind+'/?'+new URLSearchParams({query:terms.join(' AND '),fmt:'json',limit:'30'}),true);let rows=specific?(d.releases||[]):(d['release-groups']||[]);const desc=r=>[r.title,r.disambiguation,r.packaging].join(' '),limited=/limited|限定|限量|deluxe|collector/i,first=/first press|初回|初版/i,special=/special|特別|anniversary/i;if(edition)rows=rows.filter(r=>edition==='limited'?limited.test(desc(r)):edition==='first'?first.test(desc(r)):edition==='special'?special.test(desc(r)):!limited.test(desc(r))&&!first.test(desc(r))&&!special.test(desc(r)));$('coverStatus').textContent='找到 '+rows.length+' 個候選結果';for(const r of rows){const box=document.createElement('article');box.append(el('h3',r.title),el('p',(r['artist-credit']||[]).map(x=>x.name||x.artist?.name||'').join('')));const base='https://coverartarchive.org/'+kind+'/'+r.id+'/front-',im=document.createElement('img');im.src=base+'250';im.onerror=()=>{im.hidden=true};box.append(im);const b=el('button','選用此封面');b.onclick=()=>useCover(base+'500');box.append(b);link(box,'查看來源','https://musicbrainz.org/'+kind+'/'+r.id);host.append(box)}}catch(e){$('coverStatus').textContent='搜尋失敗或沒有資料'}};$('findRelease').onclick=async()=>{const title=$('searchTitle').value.trim(),artist=$('searchArtist').value.trim(),barcode=normalizeBarcodeField(),catalog=$('searchCatalog').value.trim(),country=$('searchCountry').value.trim(),format=$('searchFormat').value;if(!title&&!artist&&!barcode&&!catalog){$('searchStatus').textContent='請輸入搜尋條件';return}const host=$('results');host.replaceChildren();$('discogsResults').replaceChildren();$('searchStatus').textContent='搜尋中…';try{const queries=[];if(barcode){if(!/^\d{8,14}$/.test(barcode)){$('searchStatus').textContent='條碼格式不正確，請輸入 8 至 14 位數字';return}const codes=new Set([barcode]);if(barcode.length===12)codes.add('0'+barcode);if(barcode.length===13&&barcode.startsWith('0'))codes.add(barcode.slice(1));for(const code of codes)queries.push('barcode:'+code)}const terms=[];if(title)terms.push('release:"'+title.replaceAll('"',' ')+'"');if(artist)terms.push('artist:"'+artist.replaceAll('"',' ')+'"');if(catalog)terms.push('catno:"'+catalog.replaceAll('"',' ')+'"');if(country)terms.push('country:'+country);if(terms.length){queries.push(terms.join(' AND '));if(title&&artist)queries.push('release:"'+title.replaceAll('"',' ')+'" AND artist:"'+artist.replaceAll('"',' ')+'"');if(catalog)queries.push('catno:"'+catalog.replaceAll('"',' ')+'"')}const found=new Map();let failed=0;for(const query of [...new Set(queries)]){try{const d=await get('https://musicbrainz.org/ws/2/release/?'+new URLSearchParams({query,fmt:'json',limit:'100'}),true);for(const r of d.releases||[])found.set(r.id,r);if(found.size&&barcode)break;if(found.size&&!barcode)break}catch(e){failed++;if(failed===queries.length)throw e}}let rows=[...found.values()];if(format){const matching=rows.filter(r=>!(r.media||[]).length||(r.media||[]).some(m=>String(m.format||'').toLowerCase().includes(format==='4K UHD Blu-ray'?'uhd':format.toLowerCase())));if(matching.length)rows=matching}if(country&&barcode){const matching=rows.filter(r=>r.country===country);if(matching.length)rows=matching}if(!rows.length){hkSourceSearch();discogsFallback();$('searchStatus').textContent=failed?'部分搜尋失敗，未找到版本；可嘗試名稱或發行編號':'找不到符合條件的版本，請嘗試名稱或發行編號';return}$('searchStatus').textContent='找到 '+rows.length+' 個候選版本（請核對條碼及發行地區）';for(const r of rows){const box=document.createElement('article');box.append(el('h3',r.title),el('p',[r.date,r.country,r.barcode].filter(Boolean).join(' · ')));const apply=el('button','套用版本資料');apply.onclick=()=>{const labels=r['label-info']||[],v={title:r.title,original:r.title,artist:(r['artist-credit']||[]).map(x=>x.name||x.artist?.name||'').join(''),barcode:r.barcode||'',catalog:labels.map(x=>x['catalog-number']).filter(Boolean).join('、'),publisher:labels.map(x=>x.label?.name).filter(Boolean).join('、'),release:/^\d{4}-\d{2}-\d{2}$/.test(r.date||'')?r.date:'',releaseCountry:r.country||'',sourceUrl:'https://musicbrainz.org/release/'+r.id};for(const [k,value] of Object.entries(v))if(value&&!$('f_'+k).value)$('f_'+k).value=value;$('searchStatus').textContent='已填入空白欄位，請核對版本'};box.append(apply);const tracks=el('button','匯入 CD 曲目');tracks.onclick=async()=>{try{const d=await get('https://musicbrainz.org/ws/2/release/'+r.id+'?inc=recordings&fmt=json',true),lines=[];for(const [i,m] of (d.media||[]).entries()){if(!(m.tracks||[]).length)continue;lines.push('Disc '+(m.position||i+1));for(const [j,tr] of m.tracks.entries())lines.push((tr.number||j+1)+'. '+(tr.title||tr.recording?.title||'未命名'));lines.push('')}if(!lines.length)throw Error();if($('f_tracks').value&&!confirm('取代原有曲目？'))return;$('f_tracks').value=lines.join('\n').trim();$('searchStatus').textContent='曲目已匯入'}catch(e){$('searchStatus').textContent='曲目讀取失敗'}};box.append(tracks);link(box,'來源','https://musicbrainz.org/release/'+r.id);host.append(box)}}catch(e){$('searchStatus').textContent='查詢失敗，已提供香港及 Discogs 備用搜尋';hkSourceSearch();discogsFallback()}};const TOKEN_DB_NAME='影音光碟收藏資料庫',TOKEN_STORE='settings',TOKEN_RECORD='discogsToken';
 function openTokenDb(){return new Promise((resolve,reject)=>{if(!window.indexedDB){reject(Error('此瀏覽器不支援 IndexedDB'));return}const request=indexedDB.open(TOKEN_DB_NAME,1);request.onupgradeneeded=()=>{const db=request.result;if(!db.objectStoreNames.contains(TOKEN_STORE))db.createObjectStore(TOKEN_STORE)};request.onsuccess=()=>resolve(request.result);request.onerror=()=>reject(request.error||Error('無法開啟資料庫'))})}
 async function tokenDbAction(mode,value){const db=await openTokenDb();try{return await new Promise((resolve,reject)=>{const tx=db.transaction(TOKEN_STORE,mode==='read'?'readonly':'readwrite'),store=tx.objectStore(TOKEN_STORE),req=mode==='read'?store.get(TOKEN_RECORD):mode==='delete'?store.delete(TOKEN_RECORD):store.put(value,TOKEN_RECORD);req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error||Error('資料庫操作失敗'));tx.onabort=()=>reject(tx.error||Error('交易已中止'))})}finally{db.close()}}
 (async()=>{try{const saved=await tokenDbAction('read');if(typeof saved==='string'&&saved){$('discogsToken').value=saved;$('discogsTokenStatus').textContent='已從資料庫載入已保存 Token。'}}catch(e){$('discogsTokenStatus').textContent='未能讀取資料庫 Token：'+e.message}})();
@@ -397,6 +595,38 @@ status('尚未連線。這是手動同步測試版，預設不會上傳、下載
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 </script><script>
 /* Mobile-only filter collapse. No data or filter logic is modified. */
 (() => {
@@ -458,6 +688,38 @@ status('尚未連線。這是手動同步測試版，預設不會上傳、下載
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 </script><script>
 (()=>{'use strict';if(window.__discBarcodeZX)return;window.__discBarcodeZX=true;
 const targets=['searchBarcode','f_barcode'];
@@ -468,6 +730,38 @@ async function scan(field){if(active)return;active=true;const overlay=document.c
 function finish(value){if(done)return;done=true;controls?.stop();if(video.srcObject)video.srcObject.getTracks().forEach(t=>t.stop());overlay.remove();active=false;if(value){field.value=value;field.dispatchEvent(new Event('input',{bubbles:true}));field.dispatchEvent(new Event('change',{bubbles:true}));field.focus();}}
 close.addEventListener('click',()=>finish());try{await load();if(done)return;const reader=new ZXingBrowser.BrowserMultiFormatReader();info.textContent='請允許相機權限，並將鏡頭對準條碼。掃描後只填入數字，不會儲存收藏。';controls=await reader.decodeFromVideoDevice(undefined,video,(result,error,ctl)=>{if(result){const value=result.getText();if(/^\d{8,14}$/.test(value))finish(value);else info.textContent='已讀取非數字條碼，請對準光碟的 EAN／UPC 條碼。';}});if(done)controls.stop();}catch(e){info.textContent='無法使用相機掃描：'+e.message+'。請關閉後手動輸入條碼。';}}
 })();
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
